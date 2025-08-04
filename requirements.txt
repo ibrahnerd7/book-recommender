@@ -1,0 +1,11 @@
+pandas~=2.3.0
+langchain-community~=0.3.26
+langchain-text-splitters~=0.3.8
+langchain-openai~=0.3.27
+python-dotenv~=1.1.1
+transformers~=4.53.0
+kagglehub~=0.3.12
+seaborn~=0.13.2
+matplotlib~=3.10.3
+numpy~=1.26.4
+tqdm~=4.67.1
